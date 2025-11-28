@@ -1,8 +1,6 @@
 {
+  "/user/page": "app/user/page.js",
   "/page": "app/page.js",
-  "/campaigns/page": "app/campaigns/page.js",
-  "/auth/login/page": "app/auth/login/page.js",
-  "/admin/page": "app/admin/page.js",
-  "/donate-history/page": "app/donate-history/page.js",
-  "/about/page": "app/about/page.js"
+  "/about/page": "app/about/page.js",
+  "/donate-history/page": "app/donate-history/page.js"
 }
